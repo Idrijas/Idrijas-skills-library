@@ -10,7 +10,9 @@ Each skill lives in `skills/<skill-name>/` with a `SKILL.md` file and optional h
 
 | Skill | What it does |
 | --- | --- |
-| `your-first-skill` | Short description of what it does and when to use it. |
+| `chat-memory-exporter` | Exports conversation context, decisions, and artifacts into a portable Markdown handoff file to continue in a new chat or another LLM. |
+| `deal-finder` | Compares prices, discounts, and buying options across retailers and second-hand/refurbished sources. |
+| `match-my-summary-style` | Learns and applies a personal study-note structure, shorthand, and compression style to new summaries, continuations, or source material. |
 
 ## Usage
 
